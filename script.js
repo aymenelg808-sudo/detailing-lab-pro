@@ -8,6 +8,7 @@ const BUSINESS_CONFIG = {
   phoneHref: '+213542572636',
   instagramUrl: 'https://www.instagram.com/detailinglabpro',
   tiktokUrl: 'https://www.tiktok.com/@detailinglabpro',
+  googleSheetWebhookUrl: '', // ضع رابط Google Apps Script Web App هنا لحفظ الطلبات في Google Sheets
   currency: 'دج',
 };
 
@@ -166,7 +167,7 @@ if (elements.sendWhatsappBtn) {
 }
 
 if (elements.bookingForm) {
-  elements.bookingForm.addEventListener('submit', (event) => {
+  elements.bookingForm.addEventListener('submit', async (event) => {
     event.preventDefault();
     const name = elements.clientName.value.trim();
     const phone = elements.clientPhone.value.trim();
@@ -179,16 +180,24 @@ if (elements.bookingForm) {
       return;
     }
 
-    const orderCode = `LP-${Math.floor(1000 + Math.random() * 9000)}`;
+    const submitBtn = elements.bookingForm.querySelector('button[type="submit"]');
+    const originalBtnText = submitBtn ? submitBtn.textContent : '';
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'جاري الإرسال...';
+    }
+
+    const orderCode = `DLP-${Math.floor(1000 + Math.random() * 9000)}`;
     const record = {
       code: orderCode,
       name,
       phone,
       carModel: elements.carModel.value.trim(),
       preferredDate: elements.preferredDate.value.trim(),
+      notes: elements.clientNotes.value.trim(),
       ...state,
       estimatedPrice: formatPrice(getEstimatedTotal()),
-      createdAt: new Date().toISOString(),
+      createdAt: new Date().toLocaleString('ar-DZ'),
     };
 
     try {
@@ -197,6 +206,24 @@ if (elements.bookingForm) {
       localStorage.setItem('lamapro_bookings', JSON.stringify(existing.slice(0, 20)));
     } catch (_) {
       // Ignore storage errors in restricted contexts
+    }
+
+    if (BUSINESS_CONFIG.googleSheetWebhookUrl) {
+      try {
+        await fetch(BUSINESS_CONFIG.googleSheetWebhookUrl, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(record),
+        });
+      } catch (err) {
+        console.error('Google Sheets sync error:', err);
+      }
+    }
+
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalBtnText;
     }
 
     elements.bookingSuccessText.textContent =
