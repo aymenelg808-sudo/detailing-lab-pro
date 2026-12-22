@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detailing Lab Pro | تلميع وتنظيف السيارات الاحترافي - حجز وتواصل فوري</title>
+  <meta name="description" content="مركز Detailing Lab Pro المتخصص في تلميع السيارات، حماية النانو سيراميك، أفلام PPF، والتنظيف الداخلي العميق. احجز موعدك أو تواصل معنا مباشرة عبر واتساب في ثوانٍ.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d4a359' stroke-width='2'%3E%3Cpath d='M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2'/%3E%3Ccircle cx='7' cy='17' r='2'/%3E%3Ccircle cx='17' cy='17' r='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/>
+            <circle cx="7" cy="17" r="2"/>
+            <circle cx="17" cy="17" r="2"/>
+          </svg>
+        </span>
+        <span>
+          Detailing Lab Pro
+          <span class="brand-sub">تلميع وعناية فائقة بالسيارات</span>
+        </span>
+      </a>
+
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#studio">معاينة تفاعلية</a></li>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#booking">حساب السعر والحجز</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
+          <li><a href="#contact">معلومات التواصل</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+213542572636" class="btn btn-outline btn-sm" id="headerPhoneBtn">
+          اتصال مباشر
+        </a>
+        <a href="#booking" class="btn btn-primary btn-sm">احجز الآن</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="فتح القائمة" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/hero.jpg" alt="سيارة سوداء لامعة داخل استوديو تلميع احترافي">
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-eyebrow">العناية المتكاملة بمظهر سيارتك</span>
+          <h1>استعد بريق سيارتك كأنها جديدة.. مع تواصل وحجز في ثوانٍ</h1>
+          <p class="hero-lead">
+            نقدم خدمات تلميع الطلاء متعدد المراحل، التنظيف الداخلي العميق، وحماية النانو سيراميك باستخدام أجود المواد العالمية. اختر باقتك وتواصل معنا مباشرة عبر واتساب أو الهاتف.
+          </p>
+          <div class="hero-ctas">
+            <a href="#booking" class="btn btn-primary">احسب السعر واحجز موعدك</a>
+            <a href="#" class="btn btn-whatsapp" id="heroWhatsappBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              تواصل فوري عبر واتساب
+            </a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <span class="metric-value">+1,200</span>
+              <span class="metric-label">سيارة تم تلميعها</span>
+            </div>
+            <div>
+              <span class="metric-value">100%</span>
+              <span class="metric-label">مواد أصلية آمنة</span>
+            </div>
+            <div>
+              <span class="metric-value">خلال دقائق</span>
+              <span class="metric-label">تأكيد الموعد والرد</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Contact Strip -->
+    <section class="contact-strip" aria-label="مزايا التواصل السريع">
+      <div class="container strip-grid">
+        <div class="strip-item">
+          <div class="strip-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <span class="strip-title">أوقات العمل</span>
+            <span class="strip-desc">يومياً من 08:30 صباحاً إلى 20:00</span>
+          </div>
+        </div>
+        <div class="strip-item">
+          <div class="strip-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <span class="strip-title">المدية - شارع طريق الجزائر</span>
+            <span class="strip-desc">استقبال بالورشة أو خدمة متنقلة</span>
+          </div>
+        </div>
+        <div class="strip-item">
+          <div class="strip-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <span class="strip-title">رد واستشارة مجانية</span>
+            <span class="strip-desc">أرسل صور سيارتك لتقدير أدق</span>
+          </div>
+        </div>
+        <div class="strip-item">
+          <div class="strip-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <span class="strip-title">ضمان جودة العمل</span>
+            <span class="strip-desc">معاينة كاملة قبل الاستلام</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Animated Car Studio -->
+    <section class="section section-alt" id="studio">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">معاينة حية وتفاعلية</span>
+          <h2>شاهد كيف نعتني بسيارتك قبل أن تحجز</h2>
+          <p>اختر الخدمة التي تريدها من القائمة لمشاهدة تأثيرها المباشر على السيارة، ثم احجزها بضغطة زر.</p>
+        </div>
+
+        <div class="studio-showcase">
+          <!-- Animated Car Stage -->
+          <div class="studio-stage mode-interior animating" id="studioStage">
+            <div class="studio-topbar">
+              <div class="studio-status" id="studioStatus">
+                <span class="status-dot"></span>
+                <span id="studioStatusText">تنظيف احترافي داخلي: فتح الأبواب وتعقيم المقصورة</span>
+              </div>
+              <button type="button" class="replay-btn" id="replayAnimBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+                إعادة العرض
+              </button>
+            </div>
+
+            <div class="car-viewport">
+              <svg class="car-svg" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" aria-label="نموذج تفاعلي للسيارة">
+                <defs>
+                  <linearGradient id="carPaint" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#353d4d"/>
+                    <stop offset="45%" stop-color="#1d222b"/>
+                    <stop offset="100%" stop-color="#111419"/>
+                  </linearGradient>
+                  <linearGradient id="ceramicGloss" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#d4a359" stop-opacity="0.05"/>
+                    <stop offset="50%" stop-color="#ffffff" stop-opacity="0.45"/>
+                    <stop offset="100%" stop-color="#d4a359" stop-opacity="0.12"/>
+                  </linearGradient>
+                  <linearGradient id="glassTint" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#1d2633"/>
+                    <stop offset="100%" stop-color="#0b0e13"/>
+                  </linearGradient>
+                  <linearGradient id="washFoamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0"/>
+                    <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+                    <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="ppfFilmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.42"/>
+                    <stop offset="50%" stop-color="#ffffff" stop-opacity="0.22"/>
+                    <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.38"/>
+                  </linearGradient>
+                  <clipPath id="carBodyClip">
+                    <path d="M95,125 C110,104 165,98 245,98 L395,98 C475,98 535,108 555,134 C563,146 565,214 555,226 C535,252 475,262 395,262 L245,262 C165,262 110,256 95,235 C86,216 86,144 95,125 Z"/>
+                  </clipPath>
+                </defs>
+
+                <!-- Studio Floor Spotlight -->
+                <ellipse cx="325" cy="180" rx="260" ry="118" fill="rgba(212, 163, 89, 0.05)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+                <!-- Wheels -->
+                <rect x="148" y="90" width="64" height="16" rx="5" fill="#090a0d" stroke="#2c313a"/>
+                <rect x="424" y="90" width="64" height="16" rx="5" fill="#090a0d" stroke="#2c313a"/>
+                <rect x="148" y="254" width="64" height="16" rx="5" fill="#090a0d" stroke="#2c313a"/>
+                <rect x="424" y="254" width="64" height="16" rx="5" fill="#090a0d" stroke="#2c313a"/>
+
+                <!-- Interior Cabin Base (Visible when doors open) -->
+                <g id="cabin-interior">
+                  <rect x="180" y="108" width="215" height="144" rx="18" fill="#12151b" stroke="#2a303c" stroke-width="1.5"/>
+                  <!-- Center Console -->
+                  <rect x="215" y="166" width="135" height="28" rx="6" fill="#1d222c" stroke="#343b49"/>
+                  <rect x="315" y="172" width="26" height="16" rx="3" fill="#2c3340"/>
+                  <!-- Front Seats -->
+                  <rect x="290" y="118" width="52" height="40" rx="8" fill="#252a34" stroke="#424a59"/>
+                  <line x1="302" y1="122" x2="302" y2="154" stroke="#363d4a" stroke-width="1.5"/>
+                  <line x1="316" y1="122" x2="316" y2="154" stroke="#363d4a" stroke-width="1.5"/>
+                  <rect x="290" y="202" width="52" height="40" rx="8" fill="#252a34" stroke="#424a59"/>
+                  <line x1="302" y1="206" x2="302" y2="238" stroke="#363d4a" stroke-width="1.5"/>
+                  <line x1="316" y1="206" x2="316" y2="238" stroke="#363d4a" stroke-width="1.5"/>
+                  <!-- Rear Seats -->
+                  <rect x="200" y="118" width="48" height="40" rx="8" fill="#252a34" stroke="#424a59"/>
+                  <rect x="200" y="202" width="48" height="40" rx="8" fill="#252a34" stroke="#424a59"/>
+                  <!-- Dashboard & Steering Wheel -->
+                  <path d="M356,115 C372,115 382,128 382,180 C382,232 372,245 356,245 Z" fill="#1b2029" stroke="#363d4a"/>
+                  <circle cx="362" cy="138" r="11" fill="none" stroke="#d4a359" stroke-width="2.5"/>
+                </g>
+
+                <!-- Main Car Body (Front faces Right) -->
+                <path d="M95,125 C110,104 165,98 245,98 L395,98 C475,98 535,108 555,134 C563,146 565,214 555,226 C535,252 475,262 395,262 L245,262 C165,262 110,256 95,235 C86,216 86,144 95,125 Z"
+                      fill="url(#carPaint)" stroke="#485266" stroke-width="2"/>
+
+                <!-- Hood & Trunk Sculpt Lines -->
+                <path d="M405,122 L530,132 M405,238 L530,228 M112,128 L178,132 M112,232 L178,228"
+                      stroke="rgba(255,255,255,0.14)" stroke-width="1.5" stroke-linecap="round"/>
+
+                <!-- Windshield & Rear Glass -->
+                <path d="M342,116 C370,116 396,124 405,135 C412,155 412,205 405,225 C396,236 370,244 342,244 Z"
+                      fill="url(#glassTint)" stroke="#3b4454" stroke-width="1.5"/>
+                <path d="M168,122 C185,116 205,116 222,118 L222,242 C205,244 185,244 168,238 C162,212 162,148 168,122 Z"
+                      fill="url(#glassTint)" stroke="#3b4454" stroke-width="1.5"/>
+
+                <!-- Roof Panel -->
+                <rect x="218" y="118" width="132" height="124" rx="14" fill="url(#carPaint)" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+                <!-- Headlights & Taillights -->
+                <path d="M538,118 C550,122 556,132 558,144 L544,146 C541,136 537,128 530,122 Z" fill="#f8fafc" opacity="0.9"/>
+                <path d="M538,242 C550,238 556,228 558,216 L544,214 C541,224 537,232 530,238 Z" fill="#f8fafc" opacity="0.9"/>
+                <path d="M92,132 L103,136 L103,154 L91,152 Z" fill="#ef4444" opacity="0.85"/>
+                <path d="M92,228 L103,224 L103,206 L91,208 Z" fill="#ef4444" opacity="0.85"/>
+
+                <!-- Hinged Doors (4 Doors) -->
+                <g class="car-door" id="door-fl">
+                  <path d="M262,100 L356,100 L356,116 L262,116 Z" fill="#2c3340" stroke="#5a657a" stroke-width="1.4"/>
+                  <rect x="285" y="103" width="22" height="4" rx="2" fill="#d4a359"/>
+                  <ellipse cx="348" cy="95" rx="7" ry="4" fill="#2c3340" stroke="#5a657a"/>
+                </g>
+                <g class="car-door" id="door-rl">
+                  <path d="M180,100 L256,100 L256,116 L180,116 Z" fill="#2c3340" stroke="#5a657a" stroke-width="1.4"/>
+                  <rect x="200" y="103" width="20" height="4" rx="2" fill="#d4a359"/>
+                </g>
+                <g class="car-door" id="door-fr">
+                  <path d="M262,244 L356,244 L356,260 L262,260 Z" fill="#2c3340" stroke="#5a657a" stroke-width="1.4"/>
+                  <rect x="285" y="253" width="22" height="4" rx="2" fill="#d4a359"/>
+                  <ellipse cx="348" cy="265" rx="7" ry="4" fill="#2c3340" stroke="#5a657a"/>
+                </g>
+                <g class="car-door" id="door-rr">
+                  <path d="M180,244 L256,244 L256,260 L180,260 Z" fill="#2c3340" stroke="#5a657a" stroke-width="1.4"/>
+                  <rect x="200" y="253" width="20" height="4" rx="2" fill="#d4a359"/>
+                </g>
+
+                <!-- 1. Interior Steam / Clean Sparkles -->
+                <g class="interior-fx">
+                  <circle class="steam-puff" cx="315" cy="140" r="10" fill="rgba(186, 230, 253, 0.35)"/>
+                  <circle class="steam-puff delay-1" cx="225" cy="215" r="11" fill="rgba(186, 230, 253, 0.35)"/>
+                  <circle class="steam-puff delay-2" cx="315" cy="220" r="9" fill="rgba(212, 163, 89, 0.35)"/>
+                  <circle class="steam-puff delay-3" cx="225" cy="140" r="10" fill="rgba(186, 230, 253, 0.35)"/>
+                </g>
+
+                <!-- 2. Wash Mode: Dirt Splatters + Foam Sweep -->
+                <g clip-path="url(#carBodyClip)">
+                  <g class="dirt-layer">
+                    <circle cx="465" cy="155" r="16" fill="#6b4f35" opacity="0.75"/>
+                    <circle cx="485" cy="195" r="22" fill="#5c422c" opacity="0.7"/>
+                    <circle cx="425" cy="215" r="12" fill="#785a3c" opacity="0.75"/>
+                    <circle cx="290" cy="145" r="18" fill="#6b4f35" opacity="0.65"/>
+                    <circle cx="265" cy="200" r="24" fill="#5c422c" opacity="0.7"/>
+                    <circle cx="150" cy="175" r="19" fill="#6b4f35" opacity="0.7"/>
+                    <circle cx="340" cy="180" r="14" fill="#785a3c" opacity="0.65"/>
+                  </g>
+                  <g class="wash-sweep">
+                    <rect x="280" y="80" width="90" height="200" fill="url(#washFoamGrad)"/>
+                    <circle cx="310" cy="130" r="8" fill="#ffffff" opacity="0.8"/>
+                    <circle cx="330" cy="165" r="11" fill="#ffffff" opacity="0.7"/>
+                    <circle cx="305" cy="205" r="9" fill="#ffffff" opacity="0.8"/>
+                    <circle cx="340" cy="230" r="7" fill="#ffffff" opacity="0.75"/>
+                  </g>
+                </g>
+
+                <!-- 3. Ceramic Coating Gloss + Sweeping Light + Water Beading -->
+                <g clip-path="url(#carBodyClip)">
+                  <path class="ceramic-gloss-layer" d="M95,125 C160,108 450,108 555,134 L555,180 C440,162 170,162 95,180 Z"
+                        fill="url(#ceramicGloss)"/>
+                  <rect class="ceramic-shine-bar" x="260" y="80" width="55" height="200" transform="skewX(-18)" fill="rgba(255,255,255,0.42)"/>
+                  <g class="ceramic-droplets" fill="#bae6fd">
+                    <circle cx="445" cy="145" r="3"/>
+                    <circle cx="468" cy="162" r="2.5"/>
+                    <circle cx="490" cy="148" r="3.2"/>
+                    <circle cx="458" cy="205" r="2.8"/>
+                    <circle cx="495" cy="215" r="3"/>
+                    <circle cx="285" cy="145" r="2.6"/>
+                    <circle cx="308" cy="160" r="3"/>
+                    <circle cx="265" cy="195" r="2.5"/>
+                    <circle cx="145" cy="168" r="2.8"/>
+                  </g>
+                </g>
+
+                <!-- 4. PPF Film Sheets Dropping -->
+                <g class="ppf-layer">
+                  <path class="ppf-sheet ppf-sheet-hood" d="M402,115 C460,115 515,122 542,138 C547,155 547,205 542,222 C515,238 460,245 402,245 Z"
+                        fill="url(#ppfFilmGrad)" stroke="#7dd3fc" stroke-width="1.8" stroke-dasharray="6 4"/>
+                  <rect class="ppf-sheet ppf-sheet-roof" x="216" y="116" width="134" height="128" rx="14"
+                        fill="url(#ppfFilmGrad)" stroke="#7dd3fc" stroke-width="1.8" stroke-dasharray="6 4"/>
+                  <path class="ppf-sheet ppf-sheet-rear" d="M100,126 C125,118 152,116 176,118 L176,242 C152,244 125,242 100,234 C93,210 93,150 100,126 Z"
+                        fill="url(#ppfFilmGrad)" stroke="#7dd3fc" stroke-width="1.8" stroke-dasharray="6 4"/>
+                </g>
+
+                <!-- 5. Paint Polishing: Swirls + Rotary Polisher -->
+                <g class="swirl-layer" stroke="rgba(255,255,255,0.45)" fill="none" stroke-width="1.2">
+                  <path d="M445,155 C455,145 470,150 465,165 C460,175 445,170 450,158"/>
+                  <path d="M475,185 C485,175 500,180 495,195 C490,205 475,200 480,188"/>
+                  <path d="M270,155 C280,145 295,150 290,165 C285,175 270,170 275,158"/>
+                </g>
+                <g class="polisher-tool">
+                  <circle cx="465" cy="180" r="28" fill="rgba(212, 163, 89, 0.22)" stroke="#d4a359" stroke-width="2.5"/>
+                  <circle cx="465" cy="180" r="18" fill="#d4a359" opacity="0.85"/>
+                  <circle cx="465" cy="180" r="6" fill="#111419"/>
+                </g>
+              </svg>
+            </div>
+
+            <div class="studio-topbar" style="justify-content: flex-end;">
+              <a href="#booking" class="btn btn-primary btn-sm" id="studioBookBtn">احجز هذه الخدمة الآن</a>
+            </div>
+          </div>
+
+          <!-- Interactive Mode Buttons -->
+          <div class="mode-selector-panel" id="studioModeButtons">
+            <h3>اختر نوع الخدمة للمعاينة</h3>
+            <p>اضغط على أي خدمة لمشاهدة المحاكاة الحية:</p>
+
+            <button type="button" class="mode-btn active" data-mode="interior" data-pkg-target="تنظيف احترافي داخلي" data-status="تنظيف احترافي داخلي: فتح الأبواب وتعقيم المقصورة">
+              <div>
+                <span class="mode-btn-title">1. تنظيف احترافي داخلي</span>
+                <span class="mode-btn-sub">تفتح الأبواب مع تعقيم المقاعد بالبخار</span>
+              </div>
+              <span class="mode-price-tag">3,500 دج</span>
+            </button>
+
+            <button type="button" class="mode-btn" data-mode="ceramic" data-pkg-target="باقة النانو سيراميك الكاملة" data-status="النانو سيراميك: مضاعفة اللمعان وطبقة طاردة للماء">
+              <div>
+                <span class="mode-btn-title">2. طلاء النانو سيراميك</span>
+                <span class="mode-btn-sub">يزداد لمعان السيارة مع حماية من الماء والأتربة</span>
+              </div>
+              <span class="mode-price-tag">22,000 دج</span>
+            </button>
+
+            <button type="button" class="mode-btn" data-mode="ppf" data-pkg-target="حماية الطلاء بأفلام PPF" data-status="حماية PPF: تثبيت أفلام الحماية الشفافة على الهيكل">
+              <div>
+                <span class="mode-btn-title">3. حماية أفلام PPF</span>
+                <span class="mode-btn-sub">تسقط أوراق الحماية الشفافة وتغطي الهيكل</span>
+              </div>
+              <span class="mode-price-tag">45,000 دج</span>
+            </button>
+
+            <button type="button" class="mode-btn" data-mode="wash" data-pkg-target="غسيل احترافي شامل" data-status="غسيل احترافي: إزالة الأوساخ والغبار بالرغوة والماء">
+              <div>
+                <span class="mode-btn-title">4. غسيل احترافي شامل</span>
+                <span class="mode-btn-sub">إزالة الأوساخ العالقة بالرغوة النشطة</span>
+              </div>
+              <span class="mode-price-tag">2,000 دج</span>
+            </button>
+
+            <button type="button" class="mode-btn" data-mode="polish" data-pkg-target="تلميع احترافي + تنظيف داخلي" data-status="تلميع الطلاء: إزالة الخدوش والدوائر بجهاز التلميع">
+              <div>
+                <span class="mode-btn-title">5. تلميع وإزالة الخدوش</span>
+                <span class="mode-btn-sub">تصحيح الطلاء واستعادة البريق المرآتي</span>
+              </div>
+              <span class="mode-price-tag">8,500 دج</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">خدماتنا المتخصصة</span>
+          <h2>عناية احترافية بكل تفصيل من الداخل والخارج</h2>
+          <p>نستخدم أجهزة تلميع دقيقة ومنتجات خالية من المواد الكاشطة الضارة للحفاظ على طلاء سيارتك ومقصورتها.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-img">
+              <img src="assets/polish.jpg" alt="تلميع طلاء السيارة وإزالة الخدوش">
+            </div>
+            <div class="service-body">
+              <h3>تلميع وتصحيح الطلاء</h3>
+              <p>إزالة الخدوش السطحية، دوائر الغسيل، والأكسدة لاستعادة اللمعان المرآتي الأصلي للطلاء.</p>
+              <ul class="service-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  تلميع على 3 مراحل دقيقة
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  تلميع المصابيح الأمامية والخلفية
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  إزالة آثار القطران والحشرات
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img">
+              <img src="assets/interior.jpg" alt="تنظيف وتعقيم مقصورة السيارة والجلد">
+            </div>
+            <div class="service-body">
+              <h3>التنظيف والتعقيم الداخلي</h3>
+              <p>تنظيف عميق بالبخار للمقاعد القماشية والجلدية، السقف، والأرضيات مع ترطيب وحماية الجلد.</p>
+              <ul class="service-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  إزالة البقع الصعبة والروائح
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  تعقيم فتحات التكييف بالبخار
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  تغذية وحماية الديكورات والجلد
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-img">
+              <img src="assets/hero.jpg" alt="حماية النانو سيراميك لطلاء السيارة">
+            </div>
+            <div class="service-body">
+              <h3>حماية النانو سيراميك</h3>
+              <p>طبقة حماية زجاجية طاردة للماء والأتربة تحمي الطلاء من أشعة الشمس وتسهل الغسيل اليومي.</p>
+              <ul class="service-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  لمعان عميق ومقاومة عالية للماء
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  حماية للزجاج والجنوط
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  صيانة دورية ومتابعة بعد التركيب
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Booking & Price Estimator -->
+    <section class="section section-alt" id="booking">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">تواصل وحجز سريع</span>
+          <h2>اختر خدمتك وأرسل طلبك في 30 ثانية</h2>
+          <p>حدد نوع سيارتك والباقة المناسبة ليظهر لك السعر التقديري فوراً، ثم أرسل الطلب بضغطة زر عبر واتساب أو سجله هنا.</p>
+        </div>
+
+        <div class="booking-layout">
+          <form class="booking-panel" id="bookingForm" novalidate>
+            <!-- Step 1: Vehicle Type -->
+            <div class="step-block">
+              <div class="step-label">
+                <span class="step-num">1</span>
+                <span>اختر حجم السيارة</span>
+              </div>
+              <div class="option-pills" id="carTypeGroup">
+                <button type="button" class="choice-btn active" data-car="سيدان / صغيرة" data-multiplier="1">
+                  <span class="choice-title">سيدان / صغيرة</span>
+                  <span class="choice-sub">مثل: Golf, Clio, Accent</span>
+                </button>
+                <button type="button" class="choice-btn" data-car="دفع رباعي / SUV" data-multiplier="1.25">
+                  <span class="choice-title">دفع رباعي / SUV</span>
+                  <span class="choice-sub">مثل: Tucson, Tiguan, Duster</span>
+                </button>
+                <button type="button" class="choice-btn" data-car="عائلية كبيرة / 4x4" data-multiplier="1.45">
+                  <span class="choice-title">كبير / 4x4 فاخرة</span>
+                  <span class="choice-sub">مثل: Prado, Touareg, Pick-up</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2: Package -->
+            <div class="step-block">
+              <div class="step-label">
+                <span class="step-num">2</span>
+                <span>اختر الباقة المطلوبة</span>
+              </div>
+              <div class="option-pills" id="packageGroup">
+                <button type="button" class="choice-btn" data-pkg="غسيل احترافي شامل" data-price="2000" data-duration="60 - 90 دقيقة">
+                  <span class="choice-title">غسيل احترافي شامل</span>
+                  <span class="choice-sub">رغوة نشطة + تجفيف</span>
+                </button>
+                <button type="button" class="choice-btn" data-pkg="تنظيف احترافي داخلي" data-price="3500" data-duration="2 - 3 ساعات">
+                  <span class="choice-title">تنظيف داخلي عميق</span>
+                  <span class="choice-sub">مقاعد + تعقيم بالبخار</span>
+                </button>
+                <button type="button" class="choice-btn active" data-pkg="تلميع احترافي + تنظيف داخلي" data-price="8500" data-duration="4 - 6 ساعات">
+                  <span class="choice-title">تلميع + تنظيف VIP</span>
+                  <span class="choice-sub">إزالة خدوش + تعقيم</span>
+                </button>
+                <button type="button" class="choice-btn" data-pkg="باقة النانو سيراميك الكاملة" data-price="22000" data-duration="يوم كامل">
+                  <span class="choice-title">نانو سيراميك</span>
+                  <span class="choice-sub">لمعان وحماية طويلة</span>
+                </button>
+                <button type="button" class="choice-btn" data-pkg="حماية الطلاء بأفلام PPF" data-price="45000" data-duration="يومين">
+                  <span class="choice-title">حماية أفلام PPF</span>
+                  <span class="choice-sub">أفلام شفافة ضد الخدوش</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 3: Location -->
+            <div class="step-block">
+              <div class="step-label">
+                <span class="step-num">3</span>
+                <span>مكان تقديم الخدمة</span>
+              </div>
+              <div class="option-pills option-pills-2" id="locationGroup">
+                <button type="button" class="choice-btn active" data-loc="في الورشة (المركز)" data-extra="0">
+                  <span class="choice-title">في المركز / الورشة</span>
+                  <span class="choice-sub">تجهيز وإضاءة فحص احترافية</span>
+                </button>
+                <button type="button" class="choice-btn" data-loc="خدمة متنقلة عند باب المنزل" data-extra="1000">
+                  <span class="choice-title">خدمة متنقلة لمنزلك</span>
+                  <span class="choice-sub">نصل إليك (+1,000 دج تنقل)</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 4: Client Info -->
+            <div class="step-block" style="margin-bottom: 0;">
+              <div class="step-label">
+                <span class="step-num">4</span>
+                <span>بيانات التواصل والموعد</span>
+              </div>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="clientName">الاسم الكامل *</label>
+                  <input type="text" id="clientName" class="form-control" placeholder="مثال: أمين بن علي" required>
+                </div>
+                <div class="form-group">
+                  <label for="clientPhone">رقم الهاتف / واتساب *</label>
+                  <input type="tel" id="clientPhone" class="form-control" placeholder="مثال: 0555123456" required dir="ltr" style="text-align: right;">
+                </div>
+                <div class="form-group">
+                  <label for="carModel">نوع وموديل السيارة</label>
+                  <input type="text" id="carModel" class="form-control" placeholder="مثال: Volkswagen Golf 8 - أسود">
+                </div>
+                <div class="form-group">
+                  <label for="preferredDate">اليوم والوقت المفضل</label>
+                  <input type="text" id="preferredDate" class="form-control" placeholder="مثال: غداً الساعة 10:00 صباحاً">
+                </div>
+                <div class="form-group full">
+                  <label for="clientNotes">ملاحظات إضافية (اختياري)</label>
+                  <textarea id="clientNotes" class="form-control" placeholder="هل توجد بقع معينة، خدوش محددة، أو عنوان الخدمة المتنقلة؟"></textarea>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-whatsapp" id="sendWhatsappBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                إرسال الطلب عبر واتساب
+              </button>
+              <button type="submit" class="btn btn-primary">
+                تسجيل الطلب الآن
+              </button>
+            </div>
+
+            <div class="booking-success" id="bookingSuccess" role="status">
+              <h4>تم استلام طلبك بنجاح!</h4>
+              <p id="bookingSuccessText"></p>
+            </div>
+          </form>
+
+          <!-- Summary Sidebar -->
+          <aside class="summary-card" aria-label="ملخص الطلب التقديري">
+            <h3>ملخص الطلب التقديري</h3>
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span>حجم السيارة</span>
+                <strong id="summaryCar">سيدان / صغيرة</strong>
+              </div>
+              <div class="summary-row">
+                <span>الباقة المختارة</span>
+                <strong id="summaryPkg">تلميع احترافي + تنظيف داخلي</strong>
+              </div>
+              <div class="summary-row">
+                <span>مكان الخدمة</span>
+                <strong id="summaryLoc">في الورشة (المركز)</strong>
+              </div>
+              <div class="summary-row">
+                <span>المدة المتوقعة</span>
+                <strong id="summaryDuration">4 - 6 ساعات</strong>
+              </div>
+            </div>
+
+            <div class="price-box">
+              <span class="price-label">التكلفة التقديرية</span>
+              <span class="price-amount" id="summaryPrice">8,500 دج</span>
+              <span class="price-note">السعر النهائي يتأكد بعد معاينة حالة السيارة مجاناً.</span>
+            </div>
+
+            <div class="direct-contact-box">
+              <p>تفضل التحدث مباشرة؟ اضغط للاتصال أو تابع أعمالنا:</p>
+              <a href="tel:+213542572636" class="btn btn-outline" id="directCallBtn">
+                اتصال هاتفي: 0542 57 26 36
+              </a>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem;">
+                <a href="https://www.instagram.com/detailinglabpro" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" id="sidebarIgLink">
+                  إنستغرام
+                </a>
+                <a href="https://www.tiktok.com/@detailinglabpro" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" id="sidebarTtLink">
+                  تيك توك
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">أسئلة متكررة</span>
+          <h2>إجابات سريعة قبل حجز موعدك</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-question">
+              <span>كم يستغرق تلميع السيارة بالكامل؟</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" style="max-height: 200px;">
+              <div class="faq-answer-inner">
+                التنظيف الشامل يستغرق من ساعتين إلى 3 ساعات، أما التلميع الاحترافي متعدد المراحل مع التنظيف الداخلي فيستغرق من 4 إلى 6 ساعات حسب حالة الطلاء.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>هل يمكنني إرسال صور سيارتي عبر واتساب قبل الحضور؟</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                نعم بالتأكيد! بمجرد الضغط على زر واتساب يمكنك إرسال صور سيارتك وسنعطيك السعر الدقيق والوقت المناسب فوراً.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>هل الخدمة المتنقلة تشمل جميع المعدات والماء والكهرباء؟</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                نوفر كافة أجهزة التلميع والمكنسة والبخار ومواد التنظيف، ونحتاج فقط لمساحة ركن آمنة ومصدر كهرباء قريب (أو ننسق معك مسبقاً عند الحجز).
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Detailing Lab Pro للعناية بالسيارات</h4>
+          <p>متخصصون في تلميع السيارات، حماية النانو سيراميك، أفلام PPF، والتنظيف الداخلي العميق بأعلى معايير الدقة والأمان لطلاء سيارتك.</p>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="#studio">معاينة تفاعلية</a></li>
+            <li><a href="#services">خدماتنا</a></li>
+            <li><a href="#booking">حساب السعر والحجز</a></li>
+            <li><a href="#faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>التواصل المباشر والسوشيال ميديا</h4>
+          <ul>
+            <li>الهاتف: <a href="tel:+213542572636" id="footerPhoneLink">0542 57 26 36</a></li>
+            <li>واتساب: <a href="#" id="footerWaLink">تواصل فوري عبر واتساب</a></li>
+            <li>إنستغرام: <a href="https://www.instagram.com/detailinglabpro" target="_blank" rel="noopener noreferrer" id="footerIgLink">@detailinglabpro</a></li>
+            <li>تيك توك: <a href="https://www.tiktok.com/@detailinglabpro" target="_blank" rel="noopener noreferrer" id="footerTtLink">@detailinglabpro</a></li>
+            <li>الموقع: ولاية المدية، بلدية المدية - شارع طريق الجزائر</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Detailing Lab Pro - جميع الحقوق محفوظة</span>
+        <span>مصمم لتسهيل تواصل الزبائن وحجز المواعيد</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="#" class="floating-wa" id="floatingWaBtn" aria-label="تواصل عبر واتساب">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span>تواصل واتساب</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
